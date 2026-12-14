@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#125 Flight Deal Finder — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="62" height="62" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#ffd23f"/><path d="M12 40c14-2 26-12 34-26l6-2-4 8c-6 12-18 20-30 22z" fill="#0b4f7c"/><path d="M14 48h36" stroke="#0b4f7c" stroke-width="4" stroke-linecap="round"/></svg>
+<div><span class="badge">#125 · Intermediate</span><h1>Flight Deal Finder</h1><div>Search, filter and sort flight deals; set price alerts.</div></div>
+</header>
+<main>
+<p class="note"><b>Simulated deals:</b> every flight, price and date below is generated sample data for demo. Nothing here is bookable and no real fares are shown.</p>
+<section class="panel"><h2>Search deals (simulated)</h2>
+<div class="filters">
+<label>From <select id="from"><option value="">Anywhere</option></select></label>
+<label>To <select id="to"><option value="">Anywhere</option></select></label>
+<label>Max price (₹) <input id="maxPrice" type="number" min="0" placeholder="No limit"></label>
+<label>Stops <select id="stops"><option value="">Any</option><option value="0">Non-stop</option><option value="1">1 stop</option></select></label>
+<label>Sort by <select id="sort"><option value="price">Lowest price</option><option value="discount">Biggest discount</option><option value="duration">Shortest duration</option><option value="date">Earliest date</option></select></label>
+</div>
+<div class="err" id="err"></div>
+<p id="summary" class="meta"></p>
+<div id="results"></div>
+</section>
+<section class="panel"><h2>Price alerts (simulated)</h2>
+<p class="meta">Alerts are stored locally only. "Check now" simulates a price check against the sample data — no email is ever sent.</p>
+<form id="alertForm" novalidate>
+<div class="filters">
+<label>Route to <select id="aTo"></select></label>
+<label>Alert me under (₹) <input id="aPrice" type="number" min="1" placeholder="e.g. 5000"></label>
+<label>Email (stored locally only) <input id="aEmail" type="email" placeholder="you@example.com"></label>
+</div>
+<div class="err" id="aErr"></div><div class="ok" id="aOk"></div>
+<button type="submit">Create alert</button>
+</form>
+<div id="alerts" style="margin-top:14px"></div>
+</section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
